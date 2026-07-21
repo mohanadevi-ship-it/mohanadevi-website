@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mohana Devi's Creative Website</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #333;
+            background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #fbc2eb, #a6c1ee);
+            background-size: 400% 400%;
+            animation: gradientBG 8s ease infinite;
+        }
+
+        @keyframes gradientBG {
+            0% {background-position: 0%;}
+            50% {background-position: 100%;}
+            100% {background-position: 0%;}
+        }
+
+        header {
+            text-align: center;
+            padding: 60px;
+            background-color: rgba(255,255,255,0.3);
+        }
+
+        h1 {
+            font-size: 40px;
+            color: white;
+        }
+
+        nav {
+            text-align: center;
+            background: black;
+            padding: 12px;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 15px;
+            display: inline-block;
+            width: 260px;
+            box-shadow: 0 0 10px gray;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.08);
+        }
+
+        img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            background: black;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: black;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1 id="text"></h1>
+    <p>Designed by Mohana Devi 🌸</p>
+    <button onclick="darkMode()">Dark Mode 🌙</button>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#hobby">Hobbies</a>
+    <a href="#goals">Goals</a>
+    <a href="#skills">Skills</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome 👋</h2>
+    <p>This is my personal creative website showcasing my interests and skills.</p>
+</section>
+
+<section id="about">
+    <h2>About Me 👩‍💻</h2>
+    <p>
+        Hello! I am <b>Mohana Devi</b>, a Computer Science and Engineering student. 
+        I am passionate about technology, creativity, and continuous learning. 
+        I enjoy exploring new concepts in programming and building simple web projects.
+    </p>
+</section>
+
+<section id="hobby">
+    <h2>My Hobbies 🎨</h2>
+
+    <div class="card">
+        <img src="https://source.unsplash.com/250x200/?drawing">
+        <h3>Drawing</h3>
+        <p>I enjoy sketching and expressing my creativity through art.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://source.unsplash.com/250x200/?entertainment">
+        <h3>Watching Shows</h3>
+        <p>I like watching TV shows and movies for relaxation.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://source.unsplash.com/250x200/?dance">
+        <h3>Dance</h3>
+        <p>I am interested in learning Bharatanatyam.</p>
+    </div>
+
+</section>
+
+<section id="goals">
+    <h2>My Goals 🚀</h2>
+
+    <div class="card">
+        <h3>Short-Term Goal</h3>
+        <p>To improve my programming and communication skills.</p>
+    </div>
+
+    <div class="card">
+        <h3>Long-Term Goal</h3>
+        <p>To become a skilled software engineer.</p>
+    </div>
+
+    <div class="card">
+        <h3>Dream</h3>
+        <p>To work in a leading technology company and achieve my ambitions.</p>
+    </div>
+
+</section>
+
+<section id="skills">
+    <h2>My Skills 💻</h2>
+
+    <div class="card">
+        <h3>C / C++</h3>
+        <p>Good understanding of programming fundamentals and problem solving.</p>
+    </div>
+
+    <div class="card">
+        <h3>HTML</h3>
+        <p>Basic knowledge and able to create simple web pages and projects.</p>
+    </div>
+
+    <div class="card">
+        <h3>Java</h3>
+        <p>Currently learning Object-Oriented Programming concepts.</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Mohana Devi | Creative Portfolio</p>
+</footer>
+
+<script>
+    // Typing Effect
+    let txt = "Welcome to Mohana Devi's Creative World 🌸";
+    let i = 0;
+
+    function typing() {
+        if (i < txt.length) {
+            document.getElementById("text").innerHTML += txt.charAt(i);
+            i++;
+            setTimeout(typing, 100);
+        }
+    }
+    typing();
+
+    // Dark Mode
+    function darkMode() {
+        document.body.style.background = "black";
+        document.body.style.color = "white";
+    }
+</script>
+
+</body>
+</html>
